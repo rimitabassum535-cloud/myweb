@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>About Me | Tabassum Islam</title>
+
+<style>
+:root{
+    --primary:#2563eb;
+    --secondary:#dbeafe;
+    --background:#f8fbff;
+    --text:#1e293b;
+    --card:#ffffff;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family: "Segoe UI", sans-serif;
+    background: linear-gradient(135deg,#eff6ff,#ffffff);
+    color:var(--text);
+    line-height:1.7;
+}
+
+.container{
+    max-width:1000px;
+    margin:auto;
+    padding:40px 20px;
+}
+
+.hero{
+    background:var(--card);
+    border-radius:24px;
+    padding:60px 40px;
+    text-align:center;
+    box-shadow:0 10px 30px rgba(37,99,235,0.1);
+}
+
+.avatar{
+    width:130px;
+    height:130px;
+    border-radius:50%;
+    background:var(--primary);
+    color:white;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:3.5rem;
+    font-weight:bold;
+    margin:0 auto 20px;
+}
+
+h1{
+    font-size:3rem;
+    color:var(--primary);
+    margin-bottom:10px;
+}
+
+.tagline{
+    font-size:1.1rem;
+    color:#64748b;
+    margin-bottom:25px;
+}
+
+.intro{
+    max-width:700px;
+    margin:auto;
+    font-size:1.1rem;
+}
+
+section{
+    margin-top:30px;
+}
+
+.section-card{
+    background:white;
+    border-radius:20px;
+    padding:30px;
+    margin-top:25px;
+    box-shadow:0 6px 20px rgba(37,99,235,0.08);
+}
+
+h2{
+    color:var(--primary);
+    margin-bottom:15px;
+}
+
+.interests{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:15px;
+    margin-top:15px;
+}
+
+.interest{
+    background:var(--secondary);
+    padding:15px;
+    border-radius:12px;
+    text-align:center;
+    font-weight:500;
+}
+
+.quote{
+    text-align:center;
+    font-style:italic;
+    font-size:1.1rem;
+    color:#475569;
+}
+
+footer{
+    text-align:center;
+    margin-top:35px;
+    color:#64748b;
+}
+
+@media(max-width:768px){
+    h1{
+        font-size:2.2rem;
+    }
+
+    .hero{
+        padding:40px 25px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="hero">
+
+        <div class="avatar">T</div>
+
+        <h1>Tabassum Islam</h1>
+
+        <p class="tagline">
+            Welcome to my little corner of the internet ✨
+        </p>
+
+        <p class="intro">
+            Hi! I'm Tabassum. I'm someone who loves exploring new things,
+            learning, and making the most out of every day. This space is
+            where I share a little bit about who I am, what inspires me,
+            and the ideas that make life meaningful and exciting.
+        </p>
+
+    </div>
+
+    <section class="section-card">
+        <h2>🌿 About Me</h2>
+
+        <p>
+            I enjoy discovering new interests, expressing my creativity,
+            and finding inspiration in everyday experiences. Whether it's
+            learning a new skill, exploring a fresh idea, or simply
+            appreciating a quiet moment, I believe every experience has
+            something valuable to offer.
+        </p>
+
+        <p>
+            I strive to stay curious, be true to myself, and continuously
+            grow into a better version of who I am. For me, growth isn't
+            about perfection. It's about learning, improving, and enjoying
+            the journey along the way.
+        </p>
+    </section>
+
+    <section class="section-card">
+        <h2>💙 Things I Love</h2>
+
+        <div class="interests">
+            <div class="interest">🎵 Good Music</div>
+            <div class="interest">💬 Meaningful Conversations</div>
+            <div class="interest">☕ Cozy Moments</div>
+            <div class="interest">❤️ Time with Loved Ones</div>
+            <div class="interest">🌸 Simple Everyday Beauty</div>
+            <div class="interest">📚 Learning New Things</div>
+        </div>
+    </section>
+
+    <section class="section-card">
+        <h2>✨ My Digital Space</h2>
+
+        <p>
+            This website reflects the values that matter most to me:
+            curiosity, creativity, authenticity, and personal growth.
+            It's a place where I can share ideas, explore new interests,
+            and create things that genuinely represent who I am.
+        </p>
+
+        <p>
+            Whether you're here for a few seconds or a little longer,
+            I hope you find something that inspires you, makes you smile,
+            or helps you see the beauty in ordinary moments.
+        </p>
+    </section>
+
+    <section class="section-card">
+        <p class="quote">
+            "Stay curious, stay kind, and never stop becoming the person
+            you're meant to be."
+        </p>
+    </section>
+
+    <footer>
+        ♡ Thanks for stopping by. I hope you enjoy getting to know a little bit about me! ♡
+    </footer>
+
+</div>
+
+</body>
+</html>
